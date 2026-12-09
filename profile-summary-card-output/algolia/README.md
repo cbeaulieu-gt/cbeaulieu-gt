@@ -32,13 +32,3 @@
 ```
 
     
-
----
-
-![](./4-productive-time.svg)
-
-```
-![](https://raw.githubusercontent.com/cbeaulieu-gt/cbeaulieu-gt/main/profile-summary-card-output/algolia/4-productive-time.svg)
-```
-
-    
